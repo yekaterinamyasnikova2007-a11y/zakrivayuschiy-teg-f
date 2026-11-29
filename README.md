@@ -2,7 +2,7 @@
 
 Интерактивная страница-дневник о пути в веб-разработке, сверстанная в рамках проектной работы Яндекс Практикума. Проект сочетает ретро-эстетику пиксельной графики, плавную резиновая верстку и сложные CSS-анимации.
 
-🔗 **[Посмотреть демо на GitHub Pages]
+🔗 **[Посмотреть демо на GitHub Pages] https://yekaterinamyasnikova2007-a11y.github.io/zakrivayuschiy-teg-f/
 
 ---
 
@@ -29,7 +29,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone 
+   git clone https://github.com/yekaterinamyasnikova2007-a11y/zakrivayuschiy-teg-f.git
    ```
 2. Перейдите в папку с проектом:
    ```bash
