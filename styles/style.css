@@ -13,7 +13,7 @@
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
-  padding: 100px 0 100px 0;
+  padding: 100px 0;
   font-family: var(--main-font), sans-serif;
   font-variation-settings: "wght" var(--main-weight);
   background-image: var(--background-gradient);
@@ -131,7 +131,8 @@ main {
 }
 
 .card-text {
-  font-weight: "wght" var(--main-weight);
+  font-weight: var(--main-weight);
+  font-variation-settings: "wght" var(--main-weight);
   font-size: 18px;
   line-height: 21px;
 }
@@ -209,6 +210,9 @@ main {
 
 .button:focus {
   outline: none;
+}
+
+.button:focus-visible {
   box-shadow: 2px 2px 0 var(--accent-color);
 }
 
@@ -299,6 +303,21 @@ main {
 }
 
 @media (width <= 375px) {
+  .header-logo {
+    padding: 100px 16px;
+  }
+
+  .header-title {
+    font-size: clamp(40px, 13.0667vw, 49px);
+    line-height: 100%;
+    white-space: nowrap;
+  }
+
+  .header-descriptor {
+    font-size: 14px;
+    line-height: 100%;
+  }
+
   .card__save-button {
     display: grid;
     gap: 8px;
