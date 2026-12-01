@@ -291,6 +291,7 @@ main {
 .modal__button {
   grid-column: 1 / -1;
   min-width: 293px;
+  text-transform: uppercase;
 }
 
 .filter-brightness {
