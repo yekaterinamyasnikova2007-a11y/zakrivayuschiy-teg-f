@@ -15,7 +15,7 @@
 }
 
 .like-icon.is-liked .contour {
-  fill: var(--accent-color);
+  fill: var(--animation-fill-color);
   transition: 0.3s linear 0.06s;
 }
 

@@ -166,50 +166,45 @@ main {
 }
 
 .card__like-button {
-  border: 2px solid #000;
   width: 130px;
-  height: 38px;
-  background-color: #fff;
+}
+
+.button,
+.card__icon-button {
   cursor: pointer;
 }
 
-.button__text {
-  font-family: var(--accent-font);
-  font-weight: var(--main-weight);
-  font-size: 14px;
-  line-height: 90%;
-  position: relative;
-  z-index: 1;
-  color: var(--background-color);
-  mix-blend-mode: difference;
+.button:focus,
+.card__icon-button:focus {
+  outline: none;
 }
 
-.button svg {
-  position: relative;
-  z-index: 1;
-  color: var(--background-color);
-  mix-blend-mode: difference;
-}
-
-.card__save-button {
+.card__icon-button {
   display: flex;
-  gap: 8px;
   align-items: center;
-  padding: 0px 20px;
-  border: 2px solid #000;
-  min-width: 335px;
-  min-height: 55px;
-  background-color: #fff;
+  justify-content: center;
+  block-size: 38px;
+  padding: 0;
+  background-color: transparent;
+  border: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.card__icon-button:focus-visible {
+  border-color: var(--accent-color);
 }
 
 .button {
   position: relative;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  block-size: 38px;
+  padding: 0;
+  background-color: #fff;
+  border: 2px solid #000;
   transition: box-shadow 0.3s ease;
-}
-
-.button:focus {
-  outline: none;
 }
 
 .button:focus-visible {
@@ -228,6 +223,32 @@ main {
 
 .button:hover::before {
   transform: scaleX(1);
+}
+
+.button__text,
+.button svg {
+  position: relative;
+  z-index: 1;
+  color: var(--background-color);
+  mix-blend-mode: difference;
+}
+
+.button__text {
+  font-family: var(--accent-font);
+  font-weight: var(--main-weight);
+  font-size: 14px;
+  line-height: 90%;
+}
+
+.card__like-button {
+  inline-size: 130px;
+}
+
+.card__save-button {
+  min-inline-size: 335px;
+  block-size: 55px;
+  padding-inline: 20px;
+  gap: 8px;
 }
 
 .modal {
@@ -264,14 +285,12 @@ main {
   font-size: 14px;
   line-height: 150%;
   max-width: 234px;
+  text-transform: uppercase;
 }
 
 .modal__button {
   grid-column: 1 / -1;
-  border: 2px solid #000;
   min-width: 293px;
-  min-height: 38px;
-  background-color: #fff;
 }
 
 .filter-brightness {
@@ -303,10 +322,6 @@ main {
 }
 
 @media (width <= 375px) {
-  .header-logo {
-    padding: 100px 16px;
-  }
-
   .header-title {
     font-size: clamp(40px, 13.0667vw, 49px);
     line-height: 100%;
